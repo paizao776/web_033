@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FootZone | Sua paixão pelo futebol</title>
+<style>
+:root{--bg:#07130f;--panel:#10251c;--green:#b7f34a;--muted:#b8c8be;--white:#f6fff8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{background:linear-gradient(120deg,#0b2017,#183d28);padding:22px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;position:sticky;top:0;z-index:5;border-bottom:1px solid #31523d}
+.logo{font-size:27px;font-weight:900;letter-spacing:1px}.logo span{color:var(--green)}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:#eaf5ed;text-decoration:none;font-size:14px;font-weight:bold}nav a:hover{color:var(--green)}
+.hero{padding:82px 7% 75px;background:radial-gradient(circle at 80% 30%,#285b36 0,transparent 35%),linear-gradient(120deg,#10251b,#07130f);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}
+.tag{color:var(--green);font-weight:bold;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;margin:14px 0}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);max-width:570px;font-size:18px}
+.cta{display:inline-block;background:var(--green);color:#13200d;padding:13px 22px;border-radius:7px;text-decoration:none;font-weight:900;margin-top:12px}
+.ball{height:270px;width:270px;border-radius:50%;margin:auto;background:radial-gradient(circle at 35% 30%,#fff 0 5%,#dbe5dc 6% 25%,#26352c 26% 28%,#f5f7ed 29% 48%,#26352c 49% 51%,#dce6db 52%);box-shadow:0 25px 80px #0008;display:grid;place-items:center;color:#142018;font-size:42px;font-weight:900;transform:rotate(-18deg)}
+section{padding:65px 7%}.section-title{text-align:center;margin:0 auto 34px;max-width:700px}.section-title h2{font-size:34px;margin:5px}.section-title p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid #284534;border-radius:13px;padding:22px}.card .emoji{font-size:31px}.card h3{margin:8px 0;color:var(--green)}.card p{color:var(--muted);margin:0}
+.products{background:#0c1c14}.product{background:#142c20;border-radius:12px;overflow:hidden;border:1px solid #2b4a35}.product-art{height:150px;display:grid;place-items:center;background:linear-gradient(135deg,#1f4930,#0c2116);font-size:65px}.product div:last-child{padding:17px}.product h3{margin:0 0 4px}.product p{margin:0;color:var(--muted);font-size:14px}
+.journey{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{border-top:3px solid var(--green);background:var(--panel);padding:18px;border-radius:0 0 10px 10px}.step b{color:var(--green);display:block;margin-bottom:7px}
+.callout{background:linear-gradient(110deg,#b7f34a,#d6ff8e);color:#12200d;border-radius:15px;padding:35px;text-align:center}.callout h2{font-size:30px;margin:0 0 8px}.callout p{margin:0 0 14px}.callout a{display:inline-block;background:#10251a;color:white;padding:11px 20px;border-radius:6px;text-decoration:none;font-weight:bold}
+footer{padding:28px 7%;text-align:center;color:#9fb2a5;border-top:1px solid #263d2d;font-size:13px}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;text-align:center;padding-top:55px}.hero p{margin:0 auto}.ball{height:190px;width:190px}.cards{grid-template-columns:1fr}.journey{grid-template-columns:1fr 1fr}nav{gap:12px}}
+@media(max-width:430px){.journey{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="logo">FOOT<span>ZONE</span> ⚽</div><nav><a href="#sobre">A loja</a><a href="#produtos">Produtos</a><a href="#jornada">Experiência</a><a href="#contato">Contato</a></nav></header>
+<main>
+<section class="hero" id="sobre"><div><div class="tag">O futebol começa aqui</div><h1>Vista sua paixão.<br><span>Entre em campo.</span></h1><p>Camisas de times, chuteiras, bolas e acessórios para quem vive o futebol dentro e fora das quatro linhas.</p><a class="cta" href="#produtos">Conheça nossos produtos</a></div><div class="ball">FZ</div></section>
+<section id="produtos"><div class="section-title"><div class="tag">Tudo para o torcedor e jogador</div><h2>Encontre seu próximo favorito</h2><p>Novidades e itens para acompanhar você em cada partida.</p></div><div class="cards">
+<div class="card"><div class="emoji">👕</div><h3>Camisas de times</h3><p>Mostre a força do seu time com camisas para torcer em qualquer ocasião.</p></div>
+<div class="card"><div class="emoji">👟</div><h3>Chuteiras</h3><p>Opções para você entrar em campo e aproveitar cada jogada.</p></div>
+<div class="card"><div class="emoji">⚽</div><h3>Bolas e acessórios</h3><p>Itens esportivos para completar sua experiência com o futebol.</p></div></div></section>
+<section class="products"><div class="section-title"><div class="tag">Conteúdo da FootZone</div><h2>Futebol é muito mais que um jogo</h2><p>Acompanhe dicas, lançamentos e curiosidades.</p></div><div class="cards">
+<div class="product"><div class="product-art">👕</div><div><h3>Lançamentos de camisas</h3><p>Fique por dentro das novidades dos seus clubes.</p></div></div>
+<div class="product"><div class="product-art">👟</div><div><h3>Dicas de chuteiras</h3><p>Conheça opções e descubra como cuidar do seu material.</p></div></div>
+<div class="product"><div class="product-art">🏆</div><div><h3>Curiosidades do futebol</h3><p>Histórias, jogadores e campeonatos que marcaram o esporte.</p></div></div></div></section>
+<section id="jornada"><div class="section-title"><div class="tag">Jornada do consumidor</div><h2>Da descoberta à compra</h2><p>Um exemplo de como Ronaldo conhece a FootZone.</p></div><div class="journey">
+<div class="step"><b>01 · Descoberta</b>Ronaldo vê no Instagram uma publicação com novas camisas.</div>
+<div class="step"><b>02 · Interesse</b>Ele visita o perfil e conhece os produtos da loja.</div>
+<div class="step"><b>03 · Contato</b>Chama a FootZone pelo WhatsApp para tirar dúvidas.</div>
+<div class="step"><b>04 · Compra</b>Escolhe sua camisa e finaliza o pedido.</div></div></section>
+<section><div class="callout"><h2>Qual é o seu time do coração?</h2><p>Comente e acompanhe as novidades da FootZone!</p><a href="#contato">Fale com a FootZone</a></div></section>
+<section id="contato"><div class="section-title"><div class="tag">Fique conectado</div><h2>Siga a FootZone</h2><p>Instagram para novidades e promoções · TikTok para vídeos e conteúdos · WhatsApp para atendimento e vendas.</p></div><div class="cards">
+<div class="card"><h3>Instagram</h3><p>Divulgação de produtos, lançamentos e promoções.</p></div><div class="card"><h3>TikTok</h3><p>Vídeos curtos, desafios e conteúdos de futebol.</p></div><div class="card"><h3>WhatsApp</h3><p>Atendimento personalizado e contato para compras.</p></div></div></section>
+</main>
+<footer>FOOTZONE ⚽ · Sua paixão pelo futebol em um só lugar.<br>Projeto Integrador — Estratégia de Conteúdo Avançada (Tema 02)</footer>
+</body></html>
